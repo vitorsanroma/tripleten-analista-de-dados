@@ -16,6 +16,6 @@ O Sprint 14 reúne quatro trabalhos, todos aprovados.
 **3. Análise SQL de um serviço de leitura (`projeto_sql.ipynb`)**
 - Consultas sobre livros, autores, editoras, notas e resenhas. A senha do banco de dados da plataforma foi removida do notebook.
 
-**Observação:** os notebooks do teste A/B e da análise SQL foram executados na plataforma da TripleTen, que tem os dados e o banco de dados; aqui eles aparecem sem as saídas.
+**Observação:** os notebooks do teste A/B e da análise SQL são as versões executadas e aprovadas na plataforma da TripleTen, onde estão os dados e o banco de dados.
 
 **Ferramentas:** pandas, SciPy, Matplotlib, SQL (PostgreSQL), Tableau Public.
