@@ -1,6 +1,6 @@
 # Projetos — Analista de Dados (TripleTen)
 
-Projetos desenvolvidos durante o curso **Analista de Dados** da TripleTen (jan–dez/2026). Cada pasta traz o notebook Jupyter com o código, os gráficos e as conclusões.
+Projetos desenvolvidos durante o curso **Analista de Dados** da TripleTen (jan–ago/2026). Cada pasta traz o notebook Jupyter com o código, os gráficos e as conclusões.
 
 **Projeto em destaque — [CallMeMaybe: operadores ineficientes](sprint-14-projeto-final):** a gestão de um serviço de telefonia virtual queria saber quais operadores eram ineficientes. Na base analisada (cerca de 54 mil registros), 52,6% das chamadas recebidas foram perdidas, 99,5% delas sem operador atribuído; 153 de 749 operadores avaliados (20,4%) foram classificados como ineficientes. Entregas: notebook, [relatório (PDF)](sprint-14-projeto-final/relatorio_callmemaybe.pdf) e [dashboard no Tableau Public](https://public.tableau.com/app/profile/vitor.sanrom./viz/CallMeMaybe-Operadoresineficientes_17969425206060/CallMeMaybe-Operadoresineficientes).
 
